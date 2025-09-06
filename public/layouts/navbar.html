@@ -1,0 +1,157 @@
+<!-- Navbar Template - public/layout/navbar.html -->
+<nav class="navbar">
+  <div class="nav-container">
+    <!-- Logo/Brand -->
+    <div class="nav-brand">
+      <div class="brand-icon">
+        <i class="fas fa-cube"></i>
+      </div>
+      <span class="brand-text">Pelayanan HC</span>
+    </div>
+
+    <!-- Navigation Menu -->
+    <div class="nav-menu" id="navMenu">
+      <a href="/dashboard" class="nav-item" data-page="dashboard">
+        <i class="fas fa-home"></i>
+        <span>Dashboard</span>
+      </a>
+
+      <div class="nav-item dropdown" data-page="data-management">
+        <div class="dropdown-trigger">
+          <i class="fas fa-database"></i>
+          <span>Data Management</span>
+          <i class="fas fa-chevron-down dropdown-arrow"></i>
+        </div>
+        <div class="dropdown-menu">
+          <div class="dropdown-header">Data & Reports</div>
+          <a href="/data/employees" class="dropdown-item">
+            <i class="fas fa-users"></i>
+            <span>Data Pegawai</span>
+          </a>
+          <a href="/data/attendance" class="dropdown-item">
+            <i class="fas fa-clock"></i>
+            <span>Data Kehadiran</span>
+          </a>
+          <a href="/data/performance" class="dropdown-item">
+            <i class="fas fa-chart-line"></i>
+            <span>Data Performa</span>
+          </a>
+          <a href="/data/reports" class="dropdown-item">
+            <i class="fas fa-file-alt"></i>
+            <span>Laporan</span>
+          </a>
+          <a href="/data/input" class="dropdown-item">
+            <i class="fas fa-edit"></i>
+            <span>Input Data</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="nav-item dropdown" data-page="monitoring">
+        <div class="dropdown-trigger">
+          <i class="fas fa-chart-bar"></i>
+          <span>Monitoring</span>
+          <i class="fas fa-chevron-down dropdown-arrow"></i>
+        </div>
+        <div class="dropdown-menu">
+          <div class="dropdown-header">Monitoring Tools</div>
+          <a href="/monitoring/realtime" class="dropdown-item">
+            <i class="fas fa-eye"></i>
+            <span>Real-time Monitor</span>
+          </a>
+          <a href="/monitoring/analytics" class="dropdown-item">
+            <i class="fas fa-analytics"></i>
+            <span>Analytics</span>
+          </a>
+          <a href="/monitoring/blasting-v1" class="dropdown-item">
+            <i class="fas fa-broadcast-tower"></i>
+            <span>Blasting Monitor V1</span>
+          </a>
+          <a href="/monitoring/blasting-v2" class="dropdown-item">
+            <i class="fas fa-satellite"></i>
+            <span>Blasting Monitor V2</span>
+          </a>
+          <a href="/monitoring/alerts" class="dropdown-item">
+            <i class="fas fa-bell"></i>
+            <span>Alerts</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="nav-item dropdown" data-page="tools">
+        <div class="dropdown-trigger">
+          <i class="fas fa-tools"></i>
+          <span>Tools</span>
+          <i class="fas fa-chevron-down dropdown-arrow"></i>
+        </div>
+        <div class="dropdown-menu">
+          <div class="dropdown-header">Calculation Tools</div>
+          <a href="/tools/jkp-calculator" class="dropdown-item">
+            <i class="fas fa-calculator"></i>
+            <span>Hitung JKP</span>
+          </a>
+          <div class="dropdown-header">Data Processing</div>
+          <a href="/tools/duplicate-data" class="dropdown-item">
+            <i class="fas fa-copy"></i>
+            <span>Data Ganda</span>
+          </a>
+          <a href="/tools/shift-duplicate" class="dropdown-item">
+            <i class="fas fa-clock"></i>
+            <span>Shift Ganda</span>
+          </a>
+          <a href="/tools/export" class="dropdown-item">
+            <i class="fas fa-download"></i>
+            <span>Export Data</span>
+          </a>
+          <a href="/tools/import" class="dropdown-item">
+            <i class="fas fa-upload"></i>
+            <span>Import Data</span>
+          </a>
+          <a href="/tools/backup" class="dropdown-item">
+            <i class="fas fa-save"></i>
+            <span>Backup</span>
+          </a>
+          <a href="/tools/settings" class="dropdown-item">
+            <i class="fas fa-cog"></i>
+            <span>Settings</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- User Menu -->
+    <div class="nav-user">
+      <div class="user-dropdown">
+        <div class="user-avatar">
+          <i class="fas fa-user"></i>
+        </div>
+        <div class="user-info">
+          <span class="user-name" id="headerUserName">Administrator</span>
+          <span class="user-role" id="headerUserRole">Admin</span>
+        </div>
+        <div class="user-menu-dropdown">
+          <a href="/profile" class="user-menu-item">
+            <i class="fas fa-user-circle"></i>
+            <span>Profile</span>
+          </a>
+          <a href="/settings" class="user-menu-item">
+            <i class="fas fa-cog"></i>
+            <span>Settings</span>
+          </a>
+          <hr class="user-menu-divider" />
+          <a href="#" class="user-menu-item" id="logoutBtn">
+            <i class="fas fa-sign-out-alt"></i>
+            <span>Logout</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Toggle -->
+    <div class="nav-toggle" id="navToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>

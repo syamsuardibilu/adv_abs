@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - My App</title>
+    <link rel="stylesheet" href="/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <header class="dashboard-header">
+        <div class="header-left">
+          <h1>Dashboard</h1>
+        </div>
+        <div class="header-right">
+          <span class="welcome-text"
+            >Selamat datang, <span id="username"></span>!</span
+          >
+          <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+      </header>
+
+      <main class="dashboard-content">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3>Total Users</h3>
+            <div class="stat-number">150</div>
+          </div>
+          <div class="stat-card">
+            <h3>Active Sessions</h3>
+            <div class="stat-number">23</div>
+          </div>
+          <div class="stat-card">
+            <h3>Daily Visits</h3>
+            <div class="stat-number">1,250</div>
+          </div>
+          <div class="stat-card">
+            <h3>Revenue</h3>
+            <div class="stat-number">$15,400</div>
+          </div>
+        </div>
+
+        <div class="dashboard-sections">
+          <section class="recent-activity">
+            <h2>Recent Activity</h2>
+            <div class="activity-list">
+              <div class="activity-item">
+                <span class="activity-time">10:30 AM</span>
+                <span class="activity-text">User 'john_doe' logged in</span>
+              </div>
+              <div class="activity-item">
+                <span class="activity-time">10:15 AM</span>
+                <span class="activity-text">New user registered</span>
+              </div>
+              <div class="activity-item">
+                <span class="activity-time">09:45 AM</span>
+                <span class="activity-text">System backup completed</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="user-info">
+            <h2>Your Information</h2>
+            <div class="info-card">
+              <p><strong>Name:</strong> <span id="userFullName"></span></p>
+              <p><strong>Email:</strong> <span id="userEmail"></span></p>
+              <p><strong>Role:</strong> <span id="userRole"></span></p>
+              <p><strong>Login Time:</strong> <span id="loginTime"></span></p>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script src="/js/dashboard.js"></script>
+  </body>
+</html>
